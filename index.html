@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axel Ignacio Fraga | Portfolio de Videojuegos</title>
+  <meta
+    name="description"
+    content="Portfolio de Axel Ignacio Fraga — Desarrollador Indie, Game Designer, Level Designer y Guionista Narrativo."
+  />
+
+  <!-- Tipografías modernas de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fondo sutil con grilla estilo arcade/tech -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navegación superior -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">
+        <span class="logo-bracket">&lt;</span>AXEL<span class="logo-accent">.DEV</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto" class="nav-cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECCIÓN 1: INICIO (HERO) -->
+    <section id="inicio" class="hero">
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          Desarrollador Indie · Game Design · Narrativa
+        </div>
+
+        <h1 class="hero-title">
+          Hola, soy <span class="gradient-text">Axel Ignacio Fraga</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Creo videojuegos indie con un foco más orientado a lo
+          <strong>arcade y caótico</strong>, con mucho interés en comenzar a
+          desarrollar <strong>narrativas inmersivas</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary">Ver mis juegos</a>
+          <a href="#contacto" class="btn btn-secondary">Contactarme</a>
+        </div>
+
+        <div class="hero-tags" aria-label="Herramientas y especialidades">
+          <span>Unity</span>
+          <span>Ren'Py</span>
+          <span>Game Design</span>
+          <span>Level Design</span>
+          <span>Narrativa &amp; Guion</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">// MIS JUEGOS</p>
+          <h2 class="section-title">Proyectos Destacados</h2>
+          <p class="section-desc">
+            Una selección de videojuegos en los que participé diseñando mecánicas,
+            niveles e historias.
+          </p>
+        </div>
+
+        <!-- Filtros interactivos -->
+        <div class="filters" role="group" aria-label="Filtrar proyectos">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="game-design">Game &amp; Level Design</button>
+          <button class="filter-btn" data-filter="narrativa">Narrativa</button>
+          <button class="filter-btn" data-filter="unity">Unity</button>
+          <button class="filter-btn" data-filter="renpy">Ren'Py</button>
+        </div>
+
+        <!-- Grilla de tarjetas de proyectos -->
+        <div class="projects-grid">
+          <!-- PROYECTO 1: Time-Ops -->
+          <article class="project-card" data-categories="game-design unity">
+            <div class="project-banner banner-timeops has-media">
+              <video
+                src="assets/images/time-ops.mp4"
+                autoplay
+                loop
+                muted
+                playsinline
+                class="pixel-art"
+                aria-label="Gameplay de Time-Ops"
+              ></video>
+              <span class="project-genre">Roguelite · Top-Down 2D</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-header">
+                <h3>Time-Ops</h3>
+                <span class="engine-tag">Unity</span>
+              </div>
+
+              <p class="project-desc">
+                Shooter top-down 2D en pixel art. Roguelite enfocado en acción
+                arcade y destructiva con sinergias entre objetos, mejoras de
+                equipamiento y niveles procedurales para que cada partida sea
+                diferente.
+              </p>
+
+              <div class="role-box">
+                <strong>Mi aporte:</strong> Decisiones de Game Design y Level
+                Design, más programación en Unity.
+              </div>
+
+              <div class="project-tags">
+                <span>Pixel Art</span>
+                <span>Roguelite</span>
+                <span>Procedural</span>
+                <span>Game Design</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://gvice-studio.itch.io/timeops"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  Jugar en itch.io ↗
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-ghost btn-sm"
+                  data-project="timeops"
+                >
+                  Ver ficha
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 2: Sneaky Thief -->
+          <article class="project-card" data-categories="game-design unity">
+            <div class="project-banner banner-sneaky has-media">
+              <video
+                src="assets/images/sneaky-thief.mp4"
+                autoplay
+                loop
+                muted
+                playsinline
+                class="pixel-art"
+                aria-label="Gameplay de Sneaky Thief"
+              ></video>
+              <span class="project-genre">Sigilo · Top-Down 2D</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-header">
+                <h3>Sneaky Thief</h3>
+                <span class="engine-tag">Unity</span>
+              </div>
+
+              <p class="project-desc">
+                Shooter top-down 2D en pixel art de sigilo e infiltración con
+                estética y ritmo inspirados en <em>Hotline Miami</em>, enfocado en
+                evadir enemigos y descubrir las mejores rutas de infiltración.
+              </p>
+
+              <div class="role-box">
+                <strong>Mi aporte:</strong> Decisiones de Game Design y Level
+                Design, más programación en Unity.
+              </div>
+
+              <div class="project-tags">
+                <span>Pixel Art</span>
+                <span>Sigilo</span>
+                <span>Level Design</span>
+                <span>Infiltración</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/petoker/juego-tp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  Ver en GitHub ↗
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-ghost btn-sm"
+                  data-project="sneaky"
+                >
+                  Ver ficha
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 3: La pelota no se mancha -->
+          <article class="project-card" data-categories="narrativa renpy">
+            <div class="project-banner banner-pelota">
+              <span class="project-genre">Novela Visual · Narrativa</span>
+              <div class="banner-placeholder-title">LA PELOTA NO SE MANCHA</div>
+              <span class="banner-hint">Espacio listo para captura o GIF</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-header">
+                <h3>La pelota no se mancha</h3>
+                <span class="engine-tag engine-renpy">Ren'Py</span>
+              </div>
+
+              <p class="project-desc">
+                Novela visual y adaptación de <em>Oliver Twist</em> de Charles
+                Dickens ambientada en los barrios bajos de Buenos Aires, donde el
+                joven Ulises busca llegar a primera división en el fútbol
+                argentino enfrentando diversos conflictos.
+              </p>
+
+              <div class="role-box">
+                <strong>Mi aporte:</strong> Desarrollo narrativo completo (fichas
+                de personajes, guion literario y guion técnico).
+              </div>
+
+              <div class="project-tags">
+                <span>Narrativa</span>
+                <span>Guion</span>
+                <span>Personajes</span>
+                <span>Ren'Py</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/petoker/LaPelotaNoSeMancha"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  Ver en GitHub ↗
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-ghost btn-sm"
+                  data-project="pelota"
+                >
+                  Ver ficha
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: SOBRE MÍ Y HABILIDADES -->
+    <section id="sobre-mi" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">// PERFIL</p>
+          <h2 class="section-title">Sobre mí</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Soy <strong>Axel Ignacio Fraga</strong>, desarrollador indie
+              apasionado por crear experiencias jugables con ritmo, caos
+              controlado y personalidad propia.
+            </p>
+            <p>
+              Disfruto tanto diseñar sistemas arcade, rutas de infiltración y
+              niveles que inviten a experimentar, como construir mundos,
+              personajes y guiones que conecten emocionalmente con quien juega.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h3>🎮 Game &amp; Level Design</h3>
+              <p>
+                Diseño de mecánicas, balanceo, progresión, <em>Game Feel</em>,
+                construcción de espacios y comportamiento de habilidades,
+                objetos, enemigos y sistemas de juego.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <h3>✍️ Narrativa &amp; Guion</h3>
+              <p>
+                Creación de fichas de personajes, guion literario, guion técnico y
+                adaptación de historias para formatos interactivos.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <h3>⚙️ Motores &amp; Desarrollo</h3>
+              <p>
+                Prototipado e implementación en <strong>Unity</strong> y
+                desarrollo de novelas visuales con <strong>Ren'Py</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <p class="section-eyebrow">// CONTACTO</p>
+          <h2 class="section-title">¿Hablamos sobre un proyecto?</h2>
+          <p class="contact-desc">
+            Si te interesa colaborar en un videojuego, charlar sobre game design o
+            conocer más sobre mi trabajo, puedes escribirme directamente.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:axelfraga08@gmail.com" class="btn btn-primary">
+              Enviar correo
+            </a>
+            <button type="button" id="copy-email-btn" class="btn btn-secondary">
+              Copiar correo
+            </button>
+          </div>
+
+          <p class="email-display">axelfraga08@gmail.com</p>
+
+          <div class="social-links">
+            <a
+              href="https://www.linkedin.com/in/axel-ignacio-fraga-42007a358/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+            <a
+              href="https://github.com/petoker"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href="https://gvice-studio.itch.io/timeops"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              itch.io ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Axel Ignacio Fraga · Hecho con pasión por los videojuegos indie.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL DE FICHA DE PROYECTO -->
+  <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content">
+      <button type="button" class="modal-close" data-close-modal aria-label="Cerrar ventana">
+        ✕
+      </button>
+      <p id="modal-genre" class="section-eyebrow"></p>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-desc" class="modal-desc"></p>
+
+      <div class="modal-section">
+        <h4>Mi rol y aportes</h4>
+        <ul id="modal-contributions" class="modal-list"></ul>
+      </div>
+
+      <div class="modal-footer">
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Abrir proyecto ↗
+        </a>
+        <button type="button" class="btn btn-secondary" data-close-modal>
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
